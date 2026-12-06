@@ -140,14 +140,9 @@ A GPU runtime is recommended for BERT training.
 ## Project Contributors
 
 - Arshia Bansal
-- Arshman Kaur
-- Dhruv Garg
-- Jashanpreet Singh
 
 ## Academic Information
 
 Department of Computer Science and Engineering
-
 Chitkara University, Punjab, India
-
 Artificial Intelligence and Machine Learning (24CSE0316)
