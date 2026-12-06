@@ -19,8 +19,6 @@ The project analyzes customer opinions and emotional expressions from Dell-relat
 - Contextual emotion recognition using fine-tuned BERT.
 - Custom text prediction and model saving.
 
-## Dataset Description
-
 | Attribute | Details |
 |---|---|
 | Dataset Source | Kaggle |
