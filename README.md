@@ -83,15 +83,14 @@ Key Features
 | Voting Classifier | 76.81% | - |
 | Fine-tuned BERT | - | 70.29% |
 
-## Final Model Selection
+Final Model Selection
 
 - Sentiment Analysis: Voting Classifier (76.81%)
 - Emotion Recognition: Fine-tuned BERT (70.29%)
 
 BERT improved emotion classification accuracy from 64.65% to 70.29% compared to optimized TF-IDF with Logistic Regression.
 
-## Emotion Categories
-
+Emotion Categories
 - Anger
 - Anticipation
 - Disgust
