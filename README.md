@@ -20,7 +20,6 @@ Key Features
 - Custom text prediction and model saving.
 
 | Attribute | Details |
-|---|---|
 | Dataset Source | Kaggle |
 | Dataset Type | Secondary Dataset |
 | Original Records | 24,970 |
