@@ -31,7 +31,7 @@ Key Features
 | Sentiment Classes | 3 |
 | Emotion Classes | 8 |
 
-## Technologies and Tools
+ Technologies and Tools
 
 - Python
 - Google Colab
