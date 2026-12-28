@@ -97,7 +97,7 @@ Emotion Categories
 - Sadness
 - Surprise
 
-## Evaluation Metrics
+Evaluation Metrics
 
 - Accuracy
 - Precision
