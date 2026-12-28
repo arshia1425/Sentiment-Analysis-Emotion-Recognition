@@ -8,7 +8,6 @@ An AI/ML-based system designed to automatically identify sentiments and emotions
 
 
 Key Features
-
 - Sentiment classification into Positive, Negative, and Neutral.
 - Emotion recognition across eight emotion categories.
 - Automated text cleaning and preprocessing.
