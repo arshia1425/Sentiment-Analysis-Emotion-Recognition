@@ -133,7 +133,7 @@ Applications
 - Advanced transformer-based models.
 - Larger and more diverse datasets.
 
-## Project Contributors
+# Project Contributors
 
 - Arshia Bansal
 
