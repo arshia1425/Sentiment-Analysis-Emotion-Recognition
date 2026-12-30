@@ -137,7 +137,7 @@ Applications
 
 - Arshia Bansal
 
-## Academic Information
+# Academic Information
 
 Department of Computer Science and Engineering
 Chitkara University, Punjab, India
