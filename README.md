@@ -125,7 +125,7 @@ Applications
 - Public Opinion Analysis
 - Customer Experience Management
 
-## Future Scope
+# Future Scope
 
 - Real-time web application deployment.
 - Multilingual sentiment and emotion recognition.
