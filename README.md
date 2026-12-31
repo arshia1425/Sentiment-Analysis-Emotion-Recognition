@@ -117,7 +117,7 @@ Evaluation Metrics
 
 A GPU runtime is recommended for BERT training.
 
-Applications
+# Applications
 
 - Customer Feedback Analysis
 - Social Media Monitoring
