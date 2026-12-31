@@ -44,7 +44,7 @@ Key Features
 - BERT
 - Joblib
 
-Project Workflow
+# Project Workflow
 
 1. Dataset Collection
 2. Data Cleaning and Preprocessing
@@ -58,7 +58,7 @@ Project Workflow
 10. Best Model Selection
 11. Custom Text Prediction
 
-Machine Learning Algorithms
+# Machine Learning Algorithms
 
 - Logistic Regression
 - Naive Bayes
