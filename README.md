@@ -106,7 +106,7 @@ Evaluation Metrics
 - Confusion Matrix
 - Five-Fold Cross-Validation
 
-## How to Run
+# How to Run
 
 1. Open Sentiment_Tweets.ipynb using Google Colab.
 2. Install the required dependencies.
